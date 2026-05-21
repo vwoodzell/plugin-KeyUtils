@@ -19,7 +19,7 @@ jobs:
         arguments: jar
 
     - name: Upload as artifact
-      uses: actions/upload-artifact@v2
+      uses: actions/upload-artifact@v4
       if: ${{ github.event_name != 'pull_request' }}
       with:
         path: "build/libs/freenet-KeyUtils.jar"
